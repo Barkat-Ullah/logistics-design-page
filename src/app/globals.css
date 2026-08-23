@@ -1,26 +1,52 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --primary-orange: #F0501C;
+  --primary-orange-hover: #D84210;
+  --primary-orange-light: #FFF2ED;
+  --dark-black: #17140F;
+  --page-bg: #F7F3EE;
+  --outer-bg: #F3DFD3;
+  --card-bg: #FFFFFF;
+  --heading-dark: #1A1A1A;
+  --text-muted: #6E6C68;
+  --border-light: #E7E1D9;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@theme {
+  --color-primary-orange: var(--primary-orange);
+  --color-primary-orange-hover: var(--primary-orange-hover);
+  --color-primary-orange-light: var(--primary-orange-light);
+  --color-dark-black: var(--dark-black);
+  --color-page-bg: var(--page-bg);
+  --color-outer-bg: var(--outer-bg);
+  --color-card-bg: var(--card-bg);
+  --color-heading-dark: var(--heading-dark);
+  --color-text-muted: var(--text-muted);
+  --color-border-light: var(--border-light);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--outer-bg);
+  color: var(--heading-dark);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F3EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #D9D2C8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B3AAA0;
 }
